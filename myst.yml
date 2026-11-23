@@ -1,0 +1,61 @@
+version: 1
+
+# Converted from Zenodo record 15126395 (https://zenodo.org/records/15126395).
+project:
+  id: isp-subhasa-2025-empathy-transformers
+  title: "Enhancing human empathy in conversations using transformer-based models"
+  doi: 10.5281/zenodo.15126395
+  date: 2025-05-27
+  authors:
+  - name:
+      given: "Cherishma Kumar"
+      family: "Subhasa"
+    affiliations:
+    - "Department of Biotechnology Engineering, R V College of Engineering, Bengaluru, India"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Endriyas"
+      family: "Zenagebriel"
+    affiliations:
+    - "Department of Computational Science, Minerva University, San Francisco, United States"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Partha Pratim"
+      family: "Saha"
+    orcid: 0000-0001-8140-7272
+    affiliations:
+    - "Department of Data Science and Engineering, Birla Institute of Technology and Science, Pilani Campus, India"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Zarah"
+      family: "Rezaei"
+    affiliations:
+    - "Iranian Light Source Facility (ILSF), Institute for Research in Fundamental Sciences (IPM), Tehran, Iran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Joseph"
+      family: "AKINYEMI"
+    affiliations:
+    - "Department of Computer Science, University of York, YO10 5GH, York, United Kingdom"
+    # roles: from the CRediT sheet
+  keywords:
+  - "attention-based models"
+  - "daily dialog dataset"
+  - "emotion classification"
+  - "multi-turn text dialogues"
+  - "transformers"
+  github: https://github.com/impact-scholars/subhasa-2025-empathy-transformers
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/AxQaJEKL6c0?feature=shared
+  - file: "ISP2025-Code.ipynb"
+    title: Code
+  options:
+    youtube: https://youtu.be/AxQaJEKL6c0?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
