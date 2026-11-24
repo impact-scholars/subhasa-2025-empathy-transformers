@@ -1,49 +1,44 @@
 version: 1
 
-# Converted from Zenodo record 15126395 (https://zenodo.org/records/15126395).
+# Converted from Zenodo record 15126395 (https://zenodo.org/records/15126395): manuscript PDF,
+# public summary, CRediT sheet, figure and code notebook.
 project:
   id: isp-subhasa-2025-empathy-transformers
   title: "Enhancing human empathy in conversations using transformer-based models"
   doi: 10.5281/zenodo.15126395
   date: 2025-05-27
   authors:
-  - name:
-      given: "Cherishma Kumar"
-      family: "Subhasa"
+  - name: Cherishma Kumar Subhasa
     affiliations:
-    - "Department of Biotechnology Engineering, R V College of Engineering, Bengaluru, India"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Endriyas"
-      family: "Zenagebriel"
+    - Department of Biotechnology Engineering, R V College of Engineering, Bengaluru, India
+    roles: [Conceptualization, Data curation, Writing - review & editing]
+  - name: Endriyas Zenagebriel
     affiliations:
-    - "Department of Computational Science, Minerva University, San Francisco, United States"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Partha Pratim"
-      family: "Saha"
+    - Department of Computational Science, Minerva University, San Francisco, United States
+    roles: [Conceptualization, Data curation, Writing - review & editing]
+  - name: Partha Pratim Saha
     orcid: 0000-0001-8140-7272
+    email: technical.partha@gmail.com
+    corresponding: true
     affiliations:
-    - "Department of Data Science and Engineering, Birla Institute of Technology and Science, Pilani Campus, India"
-    # roles: from the CRediT sheet
+    - Department of Data Science and Engineering, Birla Institute of Technology and Science, Pilani Campus, India
+    roles: [Conceptualization, Data curation, Writing - review & editing]
+  - name: Zahra Rezaei
+    affiliations:
+    - Iranian Light Source Facility (ILSF), Institute for Research in Fundamental Sciences (IPM), Tehran, Iran
+    roles: [Conceptualization, Data curation, Writing - review & editing]
   - name:
-      given: "Zarah"
-      family: "Rezaei"
+      given: Joseph
+      family: AKINYEMI
+      literal: Joseph AKINYEMI
     affiliations:
-    - "Iranian Light Source Facility (ILSF), Institute for Research in Fundamental Sciences (IPM), Tehran, Iran"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Joseph"
-      family: "AKINYEMI"
-    affiliations:
-    - "Department of Computer Science, University of York, YO10 5GH, York, United Kingdom"
-    # roles: from the CRediT sheet
+    - Department of Computer Science, University of York, YO10 5GH, York, United Kingdom
   keywords:
-  - "attention-based models"
-  - "daily dialog dataset"
-  - "emotion classification"
-  - "multi-turn text dialogues"
-  - "transformers"
+  - attention-based models
+  - daily dialog dataset
+  - emotion classification
+  - multi-turn text dialogues
+  - transformers
   github: https://github.com/impact-scholars/subhasa-2025-empathy-transformers
   bibliography:
   - bib.bib
@@ -51,11 +46,11 @@ project:
   - file: index.md
   downloads:
   - title: Seminar Presentation
-    url: https://youtu.be/AxQaJEKL6c0?feature=shared
-  - file: "ISP2025-Code.ipynb"
+    url: https://www.youtube.com/watch?v=AxQaJEKL6c0
+  - file: code/ISP2025-Code.ipynb
     title: Code
   options:
-    youtube: https://youtu.be/AxQaJEKL6c0?feature=shared
+    youtube: https://www.youtube.com/watch?v=AxQaJEKL6c0
     oaktree-sapling:
       version: v0.4.0-dev.12
       edition: isp-micropublication-2024
