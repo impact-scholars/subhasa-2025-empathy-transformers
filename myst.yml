@@ -52,5 +52,4 @@ project:
   options:
     youtube: https://www.youtube.com/watch?v=AxQaJEKL6c0
     oaktree-sapling:
-      version: v0.4.0-dev.12
       edition: isp-micropublication-2024

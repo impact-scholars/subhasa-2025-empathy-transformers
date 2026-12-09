@@ -8,6 +8,10 @@ acknowledgements: |
   We thank Neuromatch Inc. for the Impact Scholar Program(ISP), which funded this work and provided the platform for guidance and mentorship.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126395>.
+:::
+
 # Introduction
 
 Large Language Models (LLMs) have become more empathetic and capable of recognising emotions via detecting, interpreting, and responding to human emotions using context-aware learning, affective computing, and psychology (Sorin et al., 2024). Emotion recognition focuses on identifying and analyzing emotions from text, visual, or speech inputs to recognize human emotional states. Therefore, classifying these emotions in conversations is critical and enables machines to recognize, understand, and respond with greater empathy and sensitivity within dialogues. Traditional models relied on one-hot encoding for emotion labelling, but these are limited in their ability to recognize overlapping emotional states. This work aims to understand how well transformers and attention-based models can accurately identify emotions in multi-turn text dialogues. Therefore, this study will help identify patterns within AI-based emotional recognition systems, which can help align them with human-like interactions and increase their overall empathic levels.
